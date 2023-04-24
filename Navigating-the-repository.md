@@ -64,17 +64,17 @@
 
 `.gitattributes`: Specify some attributes for the repository's detection of languages and reporting on which languages, and in what proportion, I am using.
 
-`.gitignore`: Tells github to not version control particular files.
+`.gitignore`: Tells GitHub to not version control particular files.
 
 `QTDublinIrish.otf`: Downloads the QTDublinIrish font for the title page.
 
-`_quarto.yml`: defines project wide settings for when Quarto renders the book. Specifies things like the author and name of the book, sets the title page, specifies the chapter files to be rendered for the book, etc.
+`_quarto.yml`: defines project-wide settings for when Quarto renders the book. Specifies things like the author and name of the book, sets the title page, specifies the chapter files to be rendered for the book, etc.
 
 `_index.qmd`: The introductory chapter of the project.
 
 `poetry.lock`: Contains a list of the python packages and their versions used for this project.
 
-`preface.tex`: A $\latex$ file for the acknowledgements page on the book.
+`preface.tex`: A LaTeX file for the acknowledgments page on the book.
 
 `prospectus.zip`: A zip file of my dissertation prospectus.
 
